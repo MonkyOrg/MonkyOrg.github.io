@@ -28,63 +28,153 @@
   <link rel="alternate" hreflang="en" href="https://monkyorg.github.io/en/">
   <link rel="alternate" hreflang="x-default" href="https://monkyorg.github.io/">
   <script src="/lang.js"></script>
+  <link rel="preload" href="/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/styles.css">
+  <meta name="theme-color" content="#0c0e15">
 </head>
 <body>
-  <nav class="translations">
-    <a href="/" hreflang="pt-BR">Português</a>
-  </nav>
+  <a class="skip" href="#inicio">Skip to content</a>
 
-  <main>
-    <img src="/logo.png" alt="Monky" class="logo">
-    <h1>MonkyOrg</h1>
-    <p class="tagline">Voice, video, screen sharing and chat with friends — on your own server, no sign-up and no company in the middle.</p>
+  <div class="progress" aria-hidden="true"><i></i><span><img src="/logo-96.webp" alt="" width="28" height="28"></span></div>
 
-    <section class="community" aria-labelledby="community-title">
-      <div class="community-badge">🐵 Community server</div>
-      <h2 id="community-title">Monky Community</h2>
-      <p>Try Monky before setting up your own: ask questions, test voice and screen sharing and try MonkyBot. Open, no password.</p>
-      <a class="community-button" href="https://monkyorg.github.io/Monky/en/convite/#~EYmDv64PTW9ua3kgQ29tbXVuaXR5">Join the server</a>
-      <div class="community-hint">The invite opens your installed Monky or offers the download.</div>
+  <header class="top wrap">
+    <a class="brand" href="/en/" aria-label="MonkyOrg, home"><img src="/logo-96.webp" alt="" width="34" height="34">MonkyOrg</a>
+    <nav aria-label="Main">
+      <a class="wide" href="https://monkyorg.github.io/Monky/en/">Discover Monky</a>
+      <a class="wide" href="https://monkyorg.github.io/Monky/en/primeiros-passos.html">Guides</a>
+      <a class="wide" href="https://github.com/MonkyOrg">GitHub</a>
+      <a class="cta" href="https://monkyorg.github.io/Monky/en/criar-seu-servidor.html">Create my server</a>
+      <span class="translations"><a href="/" hreflang="pt-BR" lang="pt-BR">Português</a></span>
+    </nav>
+  </header>
+
+  <main id="inicio" tabindex="-1">
+    <section class="hero">
+      <canvas id="rings" aria-hidden="true"></canvas>
+      <div class="wrap">
+        <div>
+          <h1>We make Monky.</h1>
+          <p class="lead">Voice, video, screens and chat for your group, on a server that belongs to you. Free, open source and with no sign-up.</p>
+          <p class="actions">
+            <a class="btn primary" href="https://monkyorg.github.io/Monky/en/">Discover Monky<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            <a class="btn" href="https://monkyorg.github.io/Monky/en/download.html">Download Monky</a>
+          </p>
+        </div>
+        <img id="mascot" src="/logo-720.webp" alt="" width="720" height="720">
+      </div>
     </section>
 
-    <div class="cards">
-      <a class="card" href="https://monkyorg.github.io/Monky/en/">
-        <span class="card-icon">📖</span>
-        <div class="card-content">
-          <div class="card-title">Documentation</div>
-          <div class="card-desc">Installation, first steps and complete guides</div>
+    <div class="stack">
+      <section class="panel amber" aria-labelledby="t-community">
+        <div class="wrap">
+          <div>
+            <h2 id="t-community">Drop by our room.</h2>
+            <p class="lead">Monky Community is the open community server. Join without a password, ask questions, try voice and screen sharing, and play with MonkyBot before setting up your own.</p>
+            <p class="actions"><a class="btn dark" href="https://monkyorg.github.io/Monky/en/convite/#~EYmDv64PTW9ua3kgQ29tbXVuaXR5">Join the server<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></p>
+            <p class="note">The invitation opens Monky if you have it. If you don’t, it shows where to download it.</p>
+          </div>
+          <div class="video topo" style="--i:0" data-play="Play the video" data-pause="Pause the video">
+              <img src="/videos/topo-en.webp" alt="A real Monky call, with three people and a SuperTuxKart race being shared." width="1440" height="800" loading="lazy">
+              <video data-src="/videos/topo-en.mp4" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video>
+              <button type="button" aria-label="Play the video"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path class="pause" d="M8 5v14M16 5v14"/><path class="play" d="M7 4.5v15l12-7.5z"/></svg></button>
+            </div>
         </div>
-      </a>
+      </section>
 
-      <a class="card" href="https://monkyorg.github.io/Monky/en/download.html">
-        <span class="card-icon">⬇️</span>
-        <div class="card-content">
-          <div class="card-title">Download</div>
-          <div class="card-desc">Get the latest build for Windows or macOS</div>
+      <section class="panel indigo" aria-labelledby="t-platforms">
+        <div class="wrap">
+          <div>
+            <h2 id="t-platforms">Opens on everything you own.</h2>
+            <p class="lead">The desktop app is the most complete. Your phone and browser join the same chats and the same calls.</p>
+          </div>
+          <ul class="platforms">
+          <li style="--i:0"><a href="https://monkyorg.github.io/Monky/en/download.html"><svg class="icon solid" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5.5 10.5 4.4V11.4H3zM12 4.2 21 3V11.4H12zM3 12.8H10.5V19.7L3 18.6zM12 12.8H21V21L12 19.8z"/></svg><span class="name">Windows</span><span class="about">Windows 10 and 11</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+          <li style="--i:1"><a href="https://monkyorg.github.io/Monky/en/download.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5h16v10.5H4zM2 19h20"/></svg><span class="name">macOS</span><span class="about">Desktop app</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+          <li style="--i:2"><a href="https://monkyorg.github.io/Monky/en/download.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h10a1.5 1.5 0 0 1 1.5 1.5v15A1.5 1.5 0 0 1 17 21H7a1.5 1.5 0 0 1-1.5-1.5v-15A1.5 1.5 0 0 1 7 3zM10.5 18h3"/></svg><span class="name">Android</span><span class="about">Android 7 or newer</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+          <li style="--i:3"><a href="https://monkyorg.github.io/Monky/en/download.html#iphone-and-ipad"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h10a1.5 1.5 0 0 1 1.5 1.5v15A1.5 1.5 0 0 1 17 21H7a1.5 1.5 0 0 1-1.5-1.5v-15A1.5 1.5 0 0 1 7 3zM10 5.5h4"/></svg><span class="name">iPhone and iPad</span><span class="about">Installed from a computer</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+          <li style="--i:4"><a href="https://monkyweb.vercel.app/"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM3 12h18M12 3c5 5 5 13 0 18M12 3c-5 5-5 13 0 18"/></svg><span class="name">Browser</span><span class="about">Nothing to install</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+          </ul>
         </div>
-      </a>
+      </section>
 
-      <a class="card" href="https://github.com/MonkyOrg/Monky">
-        <span class="card-icon">💻</span>
-        <div class="card-content">
-          <div class="card-title">GitHub</div>
-          <div class="card-desc">Source code, issues and contributing</div>
+      <section class="panel night" aria-labelledby="t-server">
+        <div class="wrap">
+          <div>
+            <h2 id="t-server">Set up your group’s server.</h2>
+            <p class="lead">It runs on your computer or a VPS, and you are in charge. The guide shows every click, from the first button to inviting your friends.</p>
+            <p class="actions"><a class="btn gold" href="https://monkyorg.github.io/Monky/en/criar-seu-servidor.html">Create my server<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></p>
+            <p class="links"><a class="link" href="https://monkyorg.github.io/Monky/en/hospedar-em-vps.html">Keep it up 24 hours a day on a VPS<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></p>
+          </div>
+          <svg class="net" viewBox="0 0 580 480" aria-hidden="true">
+            <path class="cable" pathLength="1" style="--i:0" d="M280 240 Q 212 134 92 96"/>
+            <path class="flow" pathLength="100" style="--i:0" d="M280 240 Q 212 134 92 96"/>
+            <path class="cable" pathLength="1" style="--i:1" d="M280 240 Q 403 193 468 78"/>
+            <path class="flow" pathLength="100" style="--i:1" d="M280 240 Q 403 193 468 78"/>
+            <path class="cable" pathLength="1" style="--i:2" d="M280 240 Q 385 312 512 300"/>
+            <path class="flow" pathLength="100" style="--i:2" d="M280 240 Q 385 312 512 300"/>
+            <path class="cable" pathLength="1" style="--i:3" d="M280 240 Q 256 339 300 430"/>
+            <path class="flow" pathLength="100" style="--i:3" d="M280 240 Q 256 339 300 430"/>
+            <path class="cable" pathLength="1" style="--i:4" d="M280 240 Q 155 246 62 330"/>
+            <path class="flow" pathLength="100" style="--i:4" d="M280 240 Q 155 246 62 330"/>
+            <g class="core">
+              <rect class="gap" x="204" y="200" width="152" height="80"/><rect x="204" y="176" width="152" height="60" rx="12"/><rect x="204" y="244" width="152" height="60" rx="12"/>
+              <circle cx="228" cy="206" r="6"/><circle cx="228" cy="274" r="6"/><path d="M252 206h80M252 274h80"/>
+              <text x="280" y="336">your server</text>
+            </g>
+            <g class="friend" style="--i:0"><circle cx="92" cy="96" r="34" fill="#e0668f"/><text x="92" y="105">N</text></g>
+            <g class="friend" style="--i:1"><circle cx="468" cy="78" r="34" fill="#2f9e8f"/><text x="468" y="87">R</text></g>
+            <g class="friend" style="--i:2"><circle cx="512" cy="300" r="34" fill="#d9822b"/><text x="512" y="309">D</text></g>
+            <g class="friend" style="--i:3"><circle cx="300" cy="430" r="34" fill="#8a5fd0"/><text x="300" y="439">B</text></g>
+            <g class="friend" style="--i:4"><circle cx="62" cy="330" r="34" fill="#5b7fe0"/><text x="62" y="339">T</text></g>
+          </svg>
         </div>
-      </a>
+      </section>
 
-      <a class="card" href="https://github.com/MonkyOrg/Monky/discussions">
-        <span class="card-icon">💬</span>
-        <div class="card-content">
-          <div class="card-title">Community</div>
-          <div class="card-desc">Discussions, ideas and support</div>
+      <section class="panel light" aria-labelledby="t-build">
+        <div class="wrap">
+          <div>
+            <h2 id="t-build">Build on top of it.</h2>
+            <p class="lead">Bots, games and tools that open right inside the call. The SDK is in TypeScript, and Monky’s code is open to read, change and improve.</p>
+            <p class="actions"><a class="btn primary" href="https://monkyorg.github.io/Monky/en/bots-desenvolvimento.html">Create my first bot<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></p>
+            <p class="links">
+            <a class="link" href="https://github.com/MonkyOrg/Monky">Read the code on GitHub<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            <a class="link" href="https://github.com/MonkyOrg/Monky/discussions">Join the discussions<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            </p>
+          </div>
+          <div class="build">
+            <div class="code" aria-hidden="true">
+            <p>bot.ts</p>
+            <pre><code><span style="--i:0"><i class="f">bot</i>.command({
+</span><span style="--i:1">  <i class="p">name</i>: <i class="s">'ping'</i>,
+</span><span style="--i:2">  <i class="p">description</i>: <i class="s">'Replies with pong'</i>,
+</span><span style="--i:3">  <i class="p">handler</i>: (ctx) =&gt; {
+</span><span style="--i:4">    ctx.<i class="f">publish</i>(<i class="s">'Pong!'</i>);
+</span><span style="--i:5">  },
+</span><span style="--i:6">});
+</span></code></pre>
+            </div>
+            <div class="video bots" style="--i:3" data-play="Play the video" data-pause="Pause the video">
+              <img src="/videos/bots-en.webp" alt="A Monky channel where a bot replies pong and opens a poll, with three people voting." width="520" height="640" loading="lazy">
+              <video data-src="/videos/bots-en.mp4" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video>
+              <button type="button" aria-label="Play the video"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path class="pause" d="M8 5v14M16 5v14"/><path class="play" d="M7 4.5v15l12-7.5z"/></svg></button>
+            </div>
+          </div>
         </div>
-      </a>
+      </section>
     </div>
   </main>
 
-  <footer>
-    <a href="https://github.com/MonkyOrg">MonkyOrg</a> · MIT License
+  <footer class="wrap">
+    <nav aria-label="Footer">
+      <a href="https://monkyorg.github.io/Monky/en/">Discover Monky</a>
+      <a href="https://monkyorg.github.io/Monky/en/primeiros-passos.html">Guides</a>
+      <a href="https://monkyorg.github.io/Monky/en/faq.html">FAQ</a>
+      <a href="https://monkyorg.github.io/Monky/en/download.html">Download</a>
+      <a href="https://github.com/MonkyOrg">GitHub</a>
+      <a href="https://buymeacoffee.com/monkyorg">Support the project</a>
+    </nav>
+    <p>Free and open source, under the GPL-3.0 license.</p>
   </footer>
+  <script src="/site.js" defer></script>
 </body>
 </html>
